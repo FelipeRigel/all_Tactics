@@ -1,0 +1,5 @@
+# Map definition — grid layout only
+id = training_grid
+name = Training Grid
+cols = 8
+rows = 8

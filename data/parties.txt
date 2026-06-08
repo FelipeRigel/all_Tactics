@@ -1,0 +1,31 @@
+# Party roster — unit template + race + equipment (no map position)
+# Stats are optional overrides on top of race defaults (see src/units/races/)
+# HP and MP are always derived from race base + CON / INT / WIS
+
+[azure_soldier]
+party_id = 0
+party_name = Azure
+unit_type = knight
+display_name = Warrior
+race = human
+weapon_1 = sword
+weapon_2 = lance
+armor = plate_armor
+# Knight training — stronger and faster than typical human
+strength = 14
+intelligence = 8
+wisdom = 10
+constitution = 12
+dexterity = 11
+spd = 8
+weight = 14
+
+[crimson_grunt]
+party_id = 1
+party_name = Crimson
+unit_type = grunt
+display_name = Grunt
+race = orc
+weapon_1 = club
+weapon_2 = bow
+armor = hide_armor

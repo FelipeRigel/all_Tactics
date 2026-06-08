@@ -1,0 +1,14 @@
+# Level — map reference + scenario spawns
+id = demo
+name = Demo Battle
+map = training_grid
+
+[spawn]
+party_db = azure_soldier
+col = 2
+row = 4
+
+[spawn]
+party_db = crimson_grunt
+col = 5
+row = 4

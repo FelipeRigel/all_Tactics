@@ -1,0 +1,1 @@
+"""All Tactics game package."""
